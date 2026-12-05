@@ -16,6 +16,13 @@
 5. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
 6. From an admin account, use `/addrule keyword | reply` to add a rule and `/delrule keyword` to delete one
 
+```bash
+# Install packages command
+npm install
+# Run command
+node index.js
+```
+
 ## 🚀 طريقة التشغيل
 1. من تلجرام كلم @BotFather واكتب /newbot، وانسخ التوكن
 2. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
