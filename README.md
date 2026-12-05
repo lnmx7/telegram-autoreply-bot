@@ -8,6 +8,14 @@
 **Language:** JavaScript  
 `Telegram` `Bot` `JavaScript` `Node.js` `grammY` `Auto Reply` `Moderation`
 
+## 🚀 Setup
+1. From Telegram, talk to @BotFather, send /newbot and copy the token
+2. Download the project and extract it, then install Node.js 18 or newer
+3. Copy `.env.example` to `.env` and set BOT_TOKEN and ADMIN_IDS (your Telegram account ID)
+4. In groups, send /setprivacy to @BotFather and choose Disable so the bot can read all messages
+5. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
+6. From an admin account, use `/addrule keyword | reply` to add a rule and `/delrule keyword` to delete one
+
 ## 🚀 طريقة التشغيل
 1. من تلجرام كلم @BotFather واكتب /newbot، وانسخ التوكن
 2. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
