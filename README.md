@@ -2,7 +2,7 @@
 
 > A Telegram bot that watches group and private messages and replies automatically when a configured keyword appears. Admins manage rules from inside Telegram with /addrule, /delrule and /rules, protected by an admin ID list and a cooldown between replies.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/telegram-autoreply-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/telegram-autoreply-bot/archive/refs/heads/main.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/telegram-autoreply-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/telegram-autoreply-bot/archive/refs/heads/main.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -38,6 +38,6 @@ node index.js
 بوت تلجرام يراقب الرسائل في المجموعات والخاص، ويرد تلقائياً عند ورود كلمة مفتاحية محددة. الإدارة تضيف وتحذف القواعد من داخل تلجرام بأوامر /addrule و/delrule و/rules، ومحمي بقائمة معرّفات للإدارة وبمهلة بين الردود لمنع الإزعاج.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/telegram-autoreply-bot/releases)
